@@ -77,4 +77,4 @@ I'm deepening my expertise across **Revenue Architecture, AI, APIs, distributed 
 
 ## 🌍 Connect
 
-- LinkedIn: [https://www.linkedin.com/in/YOUR-LINK/](https://www.linkedin.com/in/akash-b-3724a4204/)
+- LinkedIn: (https://www.linkedin.com/in/akash-b-3724a4204/)
