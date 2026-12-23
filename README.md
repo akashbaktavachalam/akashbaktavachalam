@@ -59,6 +59,17 @@ lifecycle automation that moves every customer from first signup to renewal. I'v
 
 ---
 
+## 🔭 Next: RevOps metrics as code
+
+Today these KPIs come from production queries I run by hand. Next, I'm moving them into the data warehouse so they refresh themselves:
+
+- **One tested definition per KPI** (speed-to-lead, routing accuracy, touchless rate, handoff SLA, CRM-vs-warehouse match), written as dbt models with tests.
+- **Daily refresh and one dashboard**, so RevOps, Sales and Finance read the same number.
+- **Alerts on drift:** when a KPI crosses its threshold, the RevOps agent posts it with a link to the records behind it.
+- **Why it matters:** numbers you can audit and trust, no one-off spreadsheets, and every routing or lifecycle change measured before and after.
+
+---
+
 ## 🪜 How the architecture evolved
 
 - **2022–23 · Automate:** declarative flows for opportunity status, lead queues, renewals and invoice reminders.
