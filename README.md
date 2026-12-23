@@ -23,7 +23,7 @@ lifecycle automation that moves every customer from first signup to renewal. I'v
 | **Account hierarchy** | Three-level Main → Regional → Local model built from product workspace clusters, with dedup, merge and repair | Guard classes, self-healing repair batch, LWC merge wizard |
 | **Routing, territory & capacity** | Weighted round-robin by seniority tier, region resolution, versioned rep profiles synced from HR, self-service capacity pause | Config-as-data (custom objects + metadata), SCD-style versioning |
 | **GTM segmentation & ICP** | Motion, segment and account potential computed from firmographics on every account | Scoring matrix, scheduled assignment + cleanup batches |
-| **ARR & forecast data model** | Sold / Current / Net Added ARR, TCV roll-ups, forecast fields | Formula → stored field migration in place, backfills |
+| **ARR & forecast data model** | Sold and Net Added ARR, TCV roll-ups, forecast fields; contributor to the Current ARR rollout in the quote-to-cash program | Scheduled roll-up batches, calculation on deal close |
 | **Lifecycle & coverage** | Account recycling, day-90 AE → AM handoff, scaled (tech-touch) GTM coverage, collaborator stamping, renewal creation | Scheduled batches with SLA tracking |
 | **Integrations & signals** | Clay, ZoomInfo/Cognism, Salesloft, Intercom, Slack, Planhat, activity roll-ups | Outbound webhooks, idempotent sync jobs |
 | **Compliance & access** | Sanctioned-country blocks, family-wide do-not-contact, profiles → permission sets, assignments as code | Least privilege, declarative policy in git |
