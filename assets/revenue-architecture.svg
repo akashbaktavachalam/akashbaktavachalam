@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" width="1000" height="800" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><filter id="s" x="-5%" y="-10%" width="110%" height="130%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.10"/></filter></defs>
+<rect width="1000" height="800" rx="20" fill="#FFFFFF"/>
+<text x="30" y="46" font-size="24" font-weight="700" fill="#0F172A">Revenue architecture I own</text>
+<text x="30" y="70" font-size="15" fill="#64748B">From first signal to retained revenue · Salesforce core + internal apps</text>
+<rect x="12" y="92" width="976" height="100" rx="16" fill="#F5F3FF" stroke="#DDD6FE"/>
+<rect x="24" y="104" width="172" height="76" rx="12" fill="#7C3AED"/>
+<text x="40" y="128" font-size="13" font-weight="700" fill="#FFFFFF" fill-opacity="0.75" letter-spacing="1">01</text>
+<text x="40" y="150" font-size="14" font-weight="800" fill="#FFFFFF" letter-spacing="0.3">SIGNALS</text>
+<text x="40" y="170" font-size="13" fill="#FFFFFF" fill-opacity="0.9">What comes in</text>
+<g filter="url(#s)"><rect x="212" y="104" width="246" height="76" rx="12" fill="#FFFFFF"/></g>
+<rect x="212" y="104" width="6" height="76" rx="3" fill="#7C3AED"/>
+<text x="234" y="137" font-size="16" font-weight="700" fill="#0F172A">Product sign-ups</text>
+<text x="234" y="160" font-size="13.5" fill="#475569">Usage data → PQL scoring</text>
+<g filter="url(#s)"><rect x="474" y="104" width="246" height="76" rx="12" fill="#FFFFFF"/></g>
+<rect x="474" y="104" width="6" height="76" rx="3" fill="#7C3AED"/>
+<text x="496" y="137" font-size="16" font-weight="700" fill="#0F172A">Marketing &amp; inbound</text>
+<text x="496" y="160" font-size="13.5" fill="#475569">Forms, events, campaigns</text>
+<g filter="url(#s)"><rect x="736" y="104" width="246" height="76" rx="12" fill="#FFFFFF"/></g>
+<rect x="736" y="104" width="6" height="76" rx="3" fill="#7C3AED"/>
+<text x="758" y="137" font-size="16" font-weight="700" fill="#0F172A">Data enrichment</text>
+<text x="758" y="160" font-size="13.5" fill="#475569">Firmographics &amp; intent</text>
+<path d="M101 195 L119 195 L110 210 Z" fill="#94A3B8"/>
+<path d="M587 195 L605 195 L596 210 Z" fill="#94A3B8"/>
+<rect x="12" y="214" width="976" height="100" rx="16" fill="#EFF6FF" stroke="#BFDBFE"/>
+<rect x="24" y="226" width="172" height="76" rx="12" fill="#2563EB"/>
+<text x="40" y="250" font-size="13" font-weight="700" fill="#FFFFFF" fill-opacity="0.75" letter-spacing="1">02</text>
+<text x="40" y="272" font-size="14" font-weight="800" fill="#FFFFFF" letter-spacing="0.3">DATA FOUNDATION</text>
+<text x="40" y="292" font-size="13" fill="#FFFFFF" fill-opacity="0.9">One clean record</text>
+<g filter="url(#s)"><rect x="212" y="226" width="246" height="76" rx="12" fill="#FFFFFF"/></g>
+<rect x="212" y="226" width="6" height="76" rx="3" fill="#2563EB"/>
+<text x="234" y="259" font-size="16" font-weight="700" fill="#0F172A">Lead-to-account match</text>
+<text x="234" y="282" font-size="13.5" fill="#475569">Every lead tied to its company</text>
+<g filter="url(#s)"><rect x="474" y="226" width="246" height="76" rx="12" fill="#FFFFFF"/></g>
+<rect x="474" y="226" width="6" height="76" rx="3" fill="#2563EB"/>
+<text x="496" y="259" font-size="16" font-weight="700" fill="#0F172A">Account hierarchy</text>
+<text x="496" y="282" font-size="13.5" fill="#475569">Global → regional → local</text>
+<g filter="url(#s)"><rect x="736" y="226" width="246" height="76" rx="12" fill="#FFFFFF"/></g>
+<rect x="736" y="226" width="6" height="76" rx="3" fill="#2563EB"/>
+<text x="758" y="259" font-size="16" font-weight="700" fill="#0F172A">Data quality</text>
+<text x="758" y="282" font-size="13.5" fill="#475569">Dedup, merge, self-repair</text>
+<path d="M101 317 L119 317 L110 332 Z" fill="#94A3B8"/>
+<path d="M587 317 L605 317 L596 332 Z" fill="#94A3B8"/>
+<rect x="12" y="336" width="976" height="100" rx="16" fill="#ECFEFF" stroke="#A5F3FC"/>
+<rect x="24" y="348" width="172" height="76" rx="12" fill="#0891B2"/>
+<text x="40" y="372" font-size="13" font-weight="700" fill="#FFFFFF" fill-opacity="0.75" letter-spacing="1">03</text>
+<text x="40" y="394" font-size="14" font-weight="800" fill="#FFFFFF" letter-spacing="0.3">INTELLIGENCE</text>
+<text x="40" y="414" font-size="13" fill="#FFFFFF" fill-opacity="0.9">What it is worth</text>
+<g filter="url(#s)"><rect x="212" y="348" width="246" height="76" rx="12" fill="#FFFFFF"/></g>
+<rect x="212" y="348" width="6" height="76" rx="3" fill="#0891B2"/>
+<text x="234" y="381" font-size="16" font-weight="700" fill="#0F172A">GTM segmentation</text>
+<text x="234" y="404" font-size="13.5" fill="#475569">Motion, segment &amp; ICP fit</text>
+<g filter="url(#s)"><rect x="474" y="348" width="246" height="76" rx="12" fill="#FFFFFF"/></g>
+<rect x="474" y="348" width="6" height="76" rx="3" fill="#0891B2"/>
+<text x="496" y="381" font-size="16" font-weight="700" fill="#0F172A">ARR &amp; forecast model</text>
+<text x="496" y="404" font-size="13.5" fill="#475569">Sold, current, net-added ARR</text>
+<g filter="url(#s)"><rect x="736" y="348" width="246" height="76" rx="12" fill="#FFFFFF"/></g>
+<rect x="736" y="348" width="6" height="76" rx="3" fill="#0891B2"/>
+<text x="758" y="381" font-size="16" font-weight="700" fill="#0F172A">Engagement signals</text>
+<text x="758" y="404" font-size="13.5" fill="#475569">Activity roll-ups, last touch</text>
+<path d="M101 439 L119 439 L110 454 Z" fill="#94A3B8"/>
+<path d="M587 439 L605 439 L596 454 Z" fill="#94A3B8"/>
+<rect x="12" y="458" width="976" height="100" rx="16" fill="#ECFDF5" stroke="#A7F3D0"/>
+<rect x="24" y="470" width="172" height="76" rx="12" fill="#059669"/>
+<text x="40" y="494" font-size="13" font-weight="700" fill="#FFFFFF" fill-opacity="0.75" letter-spacing="1">04</text>
+<text x="40" y="516" font-size="14" font-weight="800" fill="#FFFFFF" letter-spacing="0.3">EXECUTION</text>
+<text x="40" y="536" font-size="13" fill="#FFFFFF" fill-opacity="0.9">Who acts, and when</text>
+<g filter="url(#s)"><rect x="212" y="470" width="246" height="76" rx="12" fill="#FFFFFF"/></g>
+<rect x="212" y="470" width="6" height="76" rx="3" fill="#059669"/>
+<text x="234" y="503" font-size="16" font-weight="700" fill="#0F172A">Routing &amp; territory</text>
+<text x="234" y="526" font-size="13.5" fill="#475569">Weighted round robin, capacity</text>
+<g filter="url(#s)"><rect x="474" y="470" width="246" height="76" rx="12" fill="#FFFFFF"/></g>
+<rect x="474" y="470" width="6" height="76" rx="3" fill="#059669"/>
+<text x="496" y="503" font-size="16" font-weight="700" fill="#0F172A">Lifecycle handoffs</text>
+<text x="496" y="526" font-size="13.5" fill="#475569">AE → AM → CS, on SLA</text>
+<g filter="url(#s)"><rect x="736" y="470" width="246" height="76" rx="12" fill="#FFFFFF"/></g>
+<rect x="736" y="470" width="6" height="76" rx="3" fill="#059669"/>
+<text x="758" y="503" font-size="16" font-weight="700" fill="#0F172A">Renewals &amp; expansion</text>
+<text x="758" y="526" font-size="13.5" fill="#475569">Auto-created, never missed</text>
+<path d="M101 561 L119 561 L110 576 Z" fill="#94A3B8"/>
+<path d="M587 561 L605 561 L596 576 Z" fill="#94A3B8"/>
+<rect x="12" y="580" width="976" height="100" rx="16" fill="#FFFBEB" stroke="#FDE68A"/>
+<rect x="24" y="592" width="172" height="76" rx="12" fill="#D97706"/>
+<text x="40" y="616" font-size="13" font-weight="700" fill="#FFFFFF" fill-opacity="0.75" letter-spacing="1">05</text>
+<text x="40" y="638" font-size="14" font-weight="800" fill="#FFFFFF" letter-spacing="0.3">OUTCOMES</text>
+<text x="40" y="658" font-size="13" fill="#FFFFFF" fill-opacity="0.9">Business impact</text>
+<g filter="url(#s)"><rect x="212" y="592" width="246" height="76" rx="12" fill="#FFFFFF"/></g>
+<rect x="212" y="592" width="6" height="76" rx="3" fill="#D97706"/>
+<text x="234" y="625" font-size="16" font-weight="700" fill="#0F172A">Speed-to-lead</text>
+<text x="234" y="648" font-size="13.5" fill="#475569">Right rep, first time</text>
+<g filter="url(#s)"><rect x="474" y="592" width="246" height="76" rx="12" fill="#FFFFFF"/></g>
+<rect x="474" y="592" width="6" height="76" rx="3" fill="#D97706"/>
+<text x="496" y="625" font-size="16" font-weight="700" fill="#0F172A">Coverage &amp; retention</text>
+<text x="496" y="648" font-size="13.5" fill="#475569">Every customer has an owner</text>
+<g filter="url(#s)"><rect x="736" y="592" width="246" height="76" rx="12" fill="#FFFFFF"/></g>
+<rect x="736" y="592" width="6" height="76" rx="3" fill="#D97706"/>
+<text x="758" y="625" font-size="16" font-weight="700" fill="#0F172A">Forecast accuracy</text>
+<text x="758" y="648" font-size="13.5" fill="#475569">One trusted revenue number</text>
+<rect x="12" y="704" width="976" height="78" rx="16" fill="#1E293B"/>
+<text x="40" y="738" font-size="15" font-weight="800" fill="#FFFFFF" letter-spacing="0.6">PLATFORM</text>
+<text x="40" y="760" font-size="13" fill="#CBD5E1">Under every layer</text>
+<rect x="212" y="726" width="168" height="34" rx="17" fill="#334155" stroke="#475569"/>
+<text x="296.0" y="748" font-size="13" font-weight="600" fill="#F1F5F9" text-anchor="middle">CI/CD &amp; delta deploys</text>
+<rect x="390" y="726" width="214" height="34" rx="17" fill="#334155" stroke="#475569"/>
+<text x="497.0" y="748" font-size="13" font-weight="600" fill="#F1F5F9" text-anchor="middle">Access &amp; compliance as code</text>
+<rect x="614" y="726" width="196" height="34" rx="17" fill="#334155" stroke="#475569"/>
+<text x="712.0" y="748" font-size="13" font-weight="600" fill="#F1F5F9" text-anchor="middle">Health cockpit + AI fixes</text>
+<rect x="820" y="726" width="150" height="34" rx="17" fill="#334155" stroke="#475569"/>
+<text x="895.0" y="748" font-size="13" font-weight="600" fill="#F1F5F9" text-anchor="middle">RevOps control apps</text>
+</svg>

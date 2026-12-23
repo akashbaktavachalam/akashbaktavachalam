@@ -7,77 +7,15 @@ the data model, the routing and territory engine, GTM segmentation, the ARR mode
 lifecycle automation that moves every customer from first signup to renewal. I've also built the
 **CRM DevOps** platform that ships all of it safely.
 
+> I build GTM systems as one loop: **capture the signal → decide who acts → act on time → measure and learn.**
+
 ---
 
 ## 🏗 Architecture I own
 
-```mermaid
-flowchart TB
-  subgraph S1["① SIGNALS"]
-    direction LR
-    P(["🧪 Product sign-ups<br/>PLG · PQL"])
-    M(["📣 Marketing<br/>& inbound"])
-    E(["🔎 Enrichment<br/>Clay · ZoomInfo"])
-  end
-
-  subgraph S2["② DATA FOUNDATION"]
-    direction LR
-    L2A["🔗 Lead-to-account<br/>matching"]
-    H["🏢 Account hierarchy<br/>Main → Regional → Local"]
-  end
-
-  subgraph S3["③ INTELLIGENCE"]
-    direction LR
-    G["🎯 GTM segmentation<br/>& ICP scoring"]
-    A["💰 ARR & forecast<br/>data model"]
-  end
-
-  subgraph S4["④ EXECUTION"]
-    direction LR
-    R["🔀 Routing, territory<br/>& capacity"]
-    LC["♻️ Lifecycle handoffs<br/>AE → AM → CS"]
-    RN["📅 Renewals<br/>& expansion"]
-  end
-
-  subgraph S5["⑤ OUTCOMES"]
-    direction LR
-    REP(["👥 Reps work the<br/>right customer"])
-    BI(["📊 Forecast<br/>& BI"])
-    NRR(["📈 Pipeline<br/>& NRR"])
-  end
-
-  OPS{{"🛡 Platform: CRM DevOps · governance · observability · RevOps control apps"}}
-
-  P & M & E --> L2A --> H
-  H --> G & A
-  G --> R & LC
-  A --> RN
-  R --> REP
-  LC --> REP
-  RN --> NRR
-  A --> BI
-  OPS -.-> S2 & S3 & S4
-
-  classDef sig fill:#7C3AED,stroke:#5B21B6,color:#fff
-  classDef data fill:#2563EB,stroke:#1E40AF,color:#fff
-  classDef intel fill:#0891B2,stroke:#0E7490,color:#fff
-  classDef exec fill:#059669,stroke:#047857,color:#fff
-  classDef out fill:#F59E0B,stroke:#B45309,color:#111
-  classDef plat fill:#334155,stroke:#0F172A,color:#fff
-
-  class P,M,E sig
-  class L2A,H data
-  class G,A intel
-  class R,LC,RN exec
-  class REP,BI,NRR out
-  class OPS plat
-
-  style S1 fill:#F5F3FF,stroke:#7C3AED,stroke-width:2px,color:#5B21B6
-  style S2 fill:#EFF6FF,stroke:#2563EB,stroke-width:2px,color:#1E40AF
-  style S3 fill:#ECFEFF,stroke:#0891B2,stroke-width:2px,color:#0E7490
-  style S4 fill:#ECFDF5,stroke:#059669,stroke-width:2px,color:#047857
-  style S5 fill:#FFFBEB,stroke:#F59E0B,stroke-width:2px,color:#B45309
-```
+<p align="center">
+  <img src="assets/revenue-architecture.svg" alt="Revenue architecture: signals, data foundation, intelligence, execution and outcomes, on a CRM DevOps platform" width="100%">
+</p>
 
 | Domain | What I designed | Patterns |
 |--------|-----------------|----------|
@@ -128,7 +66,18 @@ flowchart TB
 - **2025 · Platform:** trigger framework, enrichment and sales-tool integrations, routing engine v1, compliance controls.
 - **2026 · Architecture:** account hierarchy, L2A, territory model, GTM scoring, ARR data model, git-based CI/CD, RevOps control apps and AI ops tooling.
 
-Public: [salesforce-patterns](https://github.com/akashbaktavachalam/salesforce-patterns) – generic, company-free versions of these patterns.
+
+---
+
+## 📂 Open-source patterns
+
+Generic, company-free versions of what I run in production, with Apex code, tests and write-ups:
+
+| Pattern | What it shows |
+|---------|---------------|
+| [Weighted round-robin routing](https://github.com/akashbaktavachalam/salesforce-patterns/blob/main/docs/03-weighted-round-robin-routing.md) | A deterministic decision engine: target weights, capacity, fallbacks, explainable decisions |
+| [Versioned configuration records](https://github.com/akashbaktavachalam/salesforce-patterns/blob/main/docs/04-versioned-configuration-records.md) | SCD Type 2 history for territories and rep profiles, versioned only on material change |
+| [Engineering handbook](https://github.com/akashbaktavachalam/salesforce-patterns/blob/main/ROADMAP.md) | Principles I apply across every build |
 
 ---
 
