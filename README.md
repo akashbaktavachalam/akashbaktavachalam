@@ -1,44 +1,82 @@
 # Hi, I'm Akash 👋
 
-**Revenue Systems Architect · Revenue Operations Engineer @ Mentimeter · Stockholm**
+**Revenue Operations Engineer @ Mentimeter · Stockholm**
 
 Since 2022 I've designed and built the **revenue architecture** behind a product-led SaaS company:
 the data model, the routing and territory engine, GTM segmentation, the ARR model, and the
 lifecycle automation that moves every customer from first signup to renewal. I've also built the
 **CRM DevOps** platform that ships all of it safely.
 
-`48 flows` · `~90 Apex classes` · `13 triggers` · `380+ fields on core objects` · `8 custom objects` · `15+ LWC` · `260+ merged PRs`
-
 ---
 
 ## 🏗 Architecture I own
 
 ```mermaid
-flowchart LR
-  subgraph Sources
-    P[Product sign-ups<br/>PLG / PQL]
-    M[Marketing & inbound]
-    E[Enrichment<br/>Clay · ZoomInfo · Cognism]
+flowchart TB
+  subgraph S1["① SIGNALS"]
+    direction LR
+    P(["🧪 Product sign-ups<br/>PLG · PQL"])
+    M(["📣 Marketing<br/>& inbound"])
+    E(["🔎 Enrichment<br/>Clay · ZoomInfo"])
   end
-  subgraph Core["Salesforce revenue core"]
-    L2A[Lead-to-account<br/>matching]
-    H[Account hierarchy<br/>Main → Regional → Local]
-    G[GTM segmentation<br/>& ICP scoring]
-    R[Routing & territory<br/>engine]
-    A[ARR & forecast<br/>data model]
-    LC[Lifecycle & coverage<br/>handoffs · renewals]
+
+  subgraph S2["② DATA FOUNDATION"]
+    direction LR
+    L2A["🔗 Lead-to-account<br/>matching"]
+    H["🏢 Account hierarchy<br/>Main → Regional → Local"]
   end
-  subgraph Consumers
-    S[Sales & CS reps]
-    O[RevOps control apps<br/>MentOS]
-    W[Data warehouse / BI]
-    X[Slack · Salesloft · Planhat]
+
+  subgraph S3["③ INTELLIGENCE"]
+    direction LR
+    G["🎯 GTM segmentation<br/>& ICP scoring"]
+    A["💰 ARR & forecast<br/>data model"]
   end
-  P & M & E --> L2A --> H --> G --> R --> S
-  H --> A --> W
-  G --> LC --> S
-  O <--> R
-  LC --> X
+
+  subgraph S4["④ EXECUTION"]
+    direction LR
+    R["🔀 Routing, territory<br/>& capacity"]
+    LC["♻️ Lifecycle handoffs<br/>AE → AM → CS"]
+    RN["📅 Renewals<br/>& expansion"]
+  end
+
+  subgraph S5["⑤ OUTCOMES"]
+    direction LR
+    REP(["👥 Reps work the<br/>right customer"])
+    BI(["📊 Forecast<br/>& BI"])
+    NRR(["📈 Pipeline<br/>& NRR"])
+  end
+
+  OPS{{"🛡 Platform: CRM DevOps · governance · observability · RevOps control apps"}}
+
+  P & M & E --> L2A --> H
+  H --> G & A
+  G --> R & LC
+  A --> RN
+  R --> REP
+  LC --> REP
+  RN --> NRR
+  A --> BI
+  OPS -.-> S2 & S3 & S4
+
+  classDef sig fill:#7C3AED,stroke:#5B21B6,color:#fff
+  classDef data fill:#2563EB,stroke:#1E40AF,color:#fff
+  classDef intel fill:#0891B2,stroke:#0E7490,color:#fff
+  classDef exec fill:#059669,stroke:#047857,color:#fff
+  classDef out fill:#F59E0B,stroke:#B45309,color:#111
+  classDef plat fill:#334155,stroke:#0F172A,color:#fff
+
+  class P,M,E sig
+  class L2A,H data
+  class G,A intel
+  class R,LC,RN exec
+  class REP,BI,NRR out
+  class OPS plat
+
+  style S1 fill:#F5F3FF,stroke:#7C3AED,stroke-width:2px,color:#5B21B6
+  style S2 fill:#EFF6FF,stroke:#2563EB,stroke-width:2px,color:#1E40AF
+  style S3 fill:#ECFEFF,stroke:#0891B2,stroke-width:2px,color:#0E7490
+  style S4 fill:#ECFDF5,stroke:#059669,stroke-width:2px,color:#047857
+  style S5 fill:#FFFBEB,stroke:#F59E0B,stroke-width:2px,color:#B45309
 ```
 
 | Domain | What I designed | Patterns |
